@@ -5,6 +5,7 @@ Sou estudante de Ciência da Computação, apaixonada por tecnologia e focada no
 Tenho construído minha base prática com <b>React, TypeScript e JavaScript</b>, além de possuir conhecimentos em lógica de programação, Java e bancos de dados. <br>
 Gosto de entender como as coisas funcionam por trás do código e estou sempre praticando e evoluindo minhas habilidades!
 </p>
+
 **Front-end & Web**<br>
 ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript&logoColor=3178C6)
